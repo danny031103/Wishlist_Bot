@@ -1,0 +1,19 @@
+{
+  "name": "wish-list-bot",
+  "version": "1.0.0",
+  "description": "iPhone shortcut → Claude AI → Google Sheets wishlist bot",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "auth": "node auth.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.9",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.1"
+  }
+}
